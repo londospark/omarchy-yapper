@@ -1,4 +1,4 @@
-import QtQuick
+import QtQuick 6.12
 
 // Wheel scrolling with a step you can feel.
 //

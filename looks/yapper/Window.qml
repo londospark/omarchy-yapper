@@ -1,4 +1,4 @@
-import QtQuick
+import QtQuick 6.12
 import Quickshell
 import qs.Commons
 import "../../shared"

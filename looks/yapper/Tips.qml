@@ -1,4 +1,4 @@
-import QtQuick
+import QtQuick 6.12
 import "../../shared/Palettes.js" as Palettes
 
 // Hover labels for icon-only buttons. One of these sits at the window's

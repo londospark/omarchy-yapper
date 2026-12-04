@@ -1,5 +1,5 @@
 pragma Singleton
-import QtQuick
+import QtQuick 6.12
 
 // The one Service.qml instance, reachable from the bar widget as well.
 //

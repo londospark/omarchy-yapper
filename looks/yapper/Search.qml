@@ -1,4 +1,4 @@
-import QtQuick
+import QtQuick 6.12
 import QtQuick.Controls
 import "../../shared"
 import "../../shared/Palettes.js" as Palettes

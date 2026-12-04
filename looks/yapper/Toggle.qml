@@ -1,4 +1,4 @@
-import QtQuick
+import QtQuick 6.12
 import "../../shared/Palettes.js" as Palettes
 
 // The 38 × 22 switch from the mock.

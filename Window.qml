@@ -1,4 +1,4 @@
-import QtQuick
+import QtQuick 6.12
 import qs.Commons
 
 // Yapper as an app window. The window itself is drawn by the chosen look

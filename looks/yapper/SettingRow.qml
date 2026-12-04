@@ -1,4 +1,4 @@
-import QtQuick
+import QtQuick 6.12
 import "../../shared/Palettes.js" as Palettes
 
 // One settings row: label and description on the left, the control on

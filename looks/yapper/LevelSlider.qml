@@ -1,4 +1,4 @@
-import QtQuick
+import QtQuick 6.12
 import "../../shared/Palettes.js" as Palettes
 
 // A range control (LevelSlider, distinct from Controls' Slider): the accent fills up to the knob. `moved` fires while

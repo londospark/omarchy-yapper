@@ -1,4 +1,4 @@
-import QtQuick
+import QtQuick 6.12
 import "../../shared/Palettes.js" as Palettes
 
 // A bordered card on bg2, the mock's settings block. Children go in the

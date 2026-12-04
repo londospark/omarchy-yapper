@@ -1,4 +1,4 @@
-import QtQuick
+import QtQuick 6.12
 import "Icons.js" as Icons
 
 // One Phosphor icon by name (https://phosphoricons.com). The families are

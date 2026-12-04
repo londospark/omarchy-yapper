@@ -7,6 +7,13 @@ All notable changes to the Yapper plugin. The format follows
 ## [Unreleased]
 
 ### Fixed
+- The popup and the window lay out again on Qt 6.12. The shell's plugin
+  loader compiles third-party QML as `import QtQuick 6.11`; on a Qt 6.12
+  runtime the positioners in that mode are never polished, so their
+  heights stayed 0 and the room list (and the strip's title) drew nothing
+  while every anchored control still appeared. The imports now state the
+  Qt minor explicitly — the host only rewrites a versionless one — which
+  needs Qt 6.12 or newer.
 - The bar widget works again in a replacement bar — a clone of `omarchy.bar`,
   such as a themed bar. Omarchy deliberately gives the widgets a replacement
   bar hosts a service-less entry facade, so `bar.shell.serviceFor()` returns

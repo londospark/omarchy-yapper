@@ -1,4 +1,4 @@
-import QtQuick
+import QtQuick 6.12
 import qs.Commons
 
 // Design tokens for the Yapper look: the mock's pixel sizes, scaled with
