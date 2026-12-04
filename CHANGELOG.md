@@ -7,6 +7,14 @@ All notable changes to the Yapper plugin. The format follows
 ## [Unreleased]
 
 ### Fixed
+- The Yapper look's popup and window list their rooms again. The hidden
+  emoji-completion card measured its width from the column inside it while
+  that column was anchored to the card's width, so the two polished each
+  other forever; the loop starved every other positioner in the scene, and
+  the room list sized itself to zero (as did the strip's title column) while
+  every row and anchored control still existed. The card now takes its width
+  from its fixed hint line. This is separate from the Qt 6.12 import fix
+  below: that fixed the Omarchy look, and the popup here is the Yapper look.
 - The popup and the window lay out again on Qt 6.12. The shell's plugin
   loader compiles third-party QML as `import QtQuick 6.11`; on a Qt 6.12
   runtime the positioners in that mode are never polished, so their

@@ -392,7 +392,12 @@ Item {
         anchors.bottom: frame.top
         anchors.bottomMargin: ui.px(8)
         z: 4
-        width: Math.max(ui.px(220), emojiColumn.implicitWidth + ui.px(10))
+        // Width comes from the fixed hint line, never from emojiColumn's
+        // implicitWidth: the column is anchored to this popup's width, so
+        // measuring one from the other made them polish each other forever.
+        // Even hidden, that loop starved the popup's list layout and the room
+        // list drew at zero height.
+        width: Math.max(ui.px(220), emojiHint.implicitWidth + ui.px(10))
         height: emojiColumn.implicitHeight + ui.px(10)
         radius: ui.px(9)
         color: root.c.bg2
@@ -427,7 +432,7 @@ Item {
           }
           Item { width: parent.width; height: ui.px(4) }
           Rectangle { width: parent.width; height: 1; color: root.c.line }
-          Text { leftPadding: ui.px(9); topPadding: ui.px(4); text: "Tab or Enter inserts"; color: root.c.muted; font.family: ui.sans; font.pixelSize: ui.px(10.5) }
+          Text { id: emojiHint; leftPadding: ui.px(9); topPadding: ui.px(4); text: "Tab or Enter inserts"; color: root.c.muted; font.family: ui.sans; font.pixelSize: ui.px(10.5) }
         }
       }
 
